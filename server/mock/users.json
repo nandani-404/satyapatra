@@ -1,0 +1,38 @@
+[
+  {
+    "id": "USR-mflgva12np8va1nfw0n",
+    "name": "Test Institute",
+    "email": "owner@example.com",
+    "passwordHash": "$2b$10$sA8ext7hS43s.2Z.FVT7OOSWKVWcYN3Jp8a1C681NOwyS3NFdqq36",
+    "role": "institution",
+    "orgName": "Test Institute",
+    "createdAt": "2025-09-15T18:37:48.314Z"
+  },
+  {
+    "id": "USR-mflh3t6eimkz4254s4",
+    "name": "System Admin",
+    "email": "admin@example.com",
+    "passwordHash": "$2b$10$odsRLOeQXFw3gYth3tTRjOZuSs45wxfKlAHz9E0MwiHy4PUGF3Lpa",
+    "role": "admin",
+    "orgName": "Platform",
+    "createdAt": "2025-09-15T18:44:26.266Z"
+  },
+  {
+    "id": "USR-mflhhbsl3fsczgt55iu",
+    "name": "Default Admin",
+    "email": "nandani@admin.gov",
+    "passwordHash": "$2b$10$wEDk3UBwQn4RNkx/ouVCqukOETLvSK3eCJZ9MLiptIXTf31GiqPrC",
+    "role": "admin",
+    "orgName": "Platform",
+    "createdAt": "2025-09-15T18:54:56.925Z"
+  },
+  {
+    "id": "USR-mflhlnyjanm0pd60rpn",
+    "name": "Amity University ",
+    "email": "qwer@edu.in",
+    "passwordHash": "$2b$10$R6uDZmh9KB1BrvmDtKsr0eFIJRPITlPrkClb3zctvANc4wZhdhJIy",
+    "role": "institution",
+    "orgName": "Amity University ",
+    "createdAt": "2025-09-15T18:58:19.383Z"
+  }
+]
